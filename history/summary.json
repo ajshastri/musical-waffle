@@ -168,11 +168,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/h2www.swgas.com.ico",
     "slug": "h2www-swgas-com",
     "status": "down",
-    "uptime": "99.84%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.35%",
-    "uptimeYear": "99.77%",
+    "uptime": "99.83%",
+    "uptimeDay": "93.95%",
+    "uptimeWeek": "99.14%",
+    "uptimeMonth": "99.15%",
+    "uptimeYear": "99.75%",
     "time": 602,
     "timeDay": 0,
     "timeWeek": 528,
@@ -190,7 +190,7 @@
       "2026-09-21": 31,
       "2026-11-01": 389,
       "2026-11-12": 283,
-      "2026-12-12": 0
+      "2026-12-12": 87
     }
   }
 ]
