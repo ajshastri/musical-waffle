@@ -13,7 +13,7 @@
     "time": 631,
     "timeDay": 652,
     "timeWeek": 598,
-    "timeMonth": 580,
+    "timeMonth": 576,
     "timeYear": 637,
     "dailyMinutesDown": {
       "2026-04-09": 33,
@@ -37,16 +37,16 @@
     "url": "https://www.nvenergy.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.nvenergy.com.ico",
     "slug": "nv-energy",
-    "status": "up",
+    "status": "down",
     "uptime": "99.56%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.07%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "98.06%",
     "uptimeMonth": "99.52%",
     "uptimeYear": "98.47%",
     "time": 330,
     "timeDay": 347,
     "timeWeek": 291,
-    "timeMonth": 276,
+    "timeMonth": 275,
     "timeYear": 324,
     "dailyMinutesDown": {
       "2025-12-31": 59,
@@ -106,7 +106,8 @@
       "2026-09-07": 104,
       "2026-09-13": 124,
       "2026-11-26": 16,
-      "2026-12-17": 195
+      "2026-12-17": 195,
+      "2026-12-20": 0
     }
   },
   {
@@ -123,7 +124,7 @@
     "time": 364,
     "timeDay": 296,
     "timeWeek": 241,
-    "timeMonth": 265,
+    "timeMonth": 264,
     "timeYear": 344,
     "dailyMinutesDown": {
       "2026-02-08": 22,
@@ -150,7 +151,7 @@
     "time": 624,
     "timeDay": 771,
     "timeWeek": 698,
-    "timeMonth": 581,
+    "timeMonth": 579,
     "timeYear": 630,
     "dailyMinutesDown": {
       "2026-07-22": 181,
