@@ -4,17 +4,17 @@
     "url": "https://www.swgas.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.swgas.com.ico",
     "slug": "southwest-gas",
-    "status": "down",
-    "uptime": "99.79%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "98.14%",
-    "uptimeYear": "99.59%",
+    "status": "up",
+    "uptime": "99.78%",
+    "uptimeDay": "83.70%",
+    "uptimeWeek": "97.67%",
+    "uptimeMonth": "97.62%",
+    "uptimeYear": "99.54%",
     "time": 630,
-    "timeDay": 705,
-    "timeWeek": 612,
-    "timeMonth": 591,
-    "timeYear": 635,
+    "timeDay": 759,
+    "timeWeek": 637,
+    "timeMonth": 598,
+    "timeYear": 634,
     "dailyMinutesDown": {
       "2026-04-09": 33,
       "2026-07-22": 191,
@@ -30,7 +30,8 @@
       "2026-11-12": 293,
       "2026-12-16": 354,
       "2026-12-15": 455,
-      "2026-12-25": 5
+      "2026-12-26": 87,
+      "2026-12-25": 148
     }
   },
   {
@@ -44,7 +45,7 @@
     "uptimeWeek": "93.70%",
     "uptimeMonth": "98.07%",
     "uptimeYear": "98.35%",
-    "time": 333,
+    "time": 331,
     "timeDay": 366,
     "timeWeek": 306,
     "timeMonth": 287,
@@ -129,7 +130,7 @@
     "timeDay": 397,
     "timeWeek": 299,
     "timeMonth": 281,
-    "timeYear": 344,
+    "timeYear": 343,
     "dailyMinutesDown": {
       "2026-02-08": 22,
       "2026-07-22": 186,
@@ -175,17 +176,17 @@
     "url": "https://h2www.swgas.com",
     "icon": "https://icons.duckduckgo.com/ip3/h2www.swgas.com.ico",
     "slug": "h2www-swgas-com",
-    "status": "down",
-    "uptime": "99.78%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "96.72%",
-    "uptimeYear": "99.49%",
+    "status": "up",
+    "uptime": "99.77%",
+    "uptimeDay": "84.03%",
+    "uptimeWeek": "97.72%",
+    "uptimeMonth": "96.20%",
+    "uptimeYear": "99.45%",
     "time": 605,
-    "timeDay": 777,
-    "timeWeek": 616,
+    "timeDay": 679,
+    "timeWeek": 611,
     "timeMonth": 576,
-    "timeYear": 613,
+    "timeYear": 612,
     "dailyMinutesDown": {
       "2026-04-09": 33,
       "2026-07-22": 177,
@@ -201,7 +202,8 @@
       "2026-12-12": 632,
       "2026-12-16": 354,
       "2026-12-15": 450,
-      "2026-12-25": 0
+      "2026-12-26": 87,
+      "2026-12-25": 143
     }
   }
 ]
