@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.swgas.com.ico",
     "slug": "southwest-gas",
     "status": "down",
-    "uptime": "99.78%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "97.62%",
-    "uptimeMonth": "97.61%",
-    "uptimeYear": "99.54%",
+    "uptime": "99.77%",
+    "uptimeDay": "91.71%",
+    "uptimeWeek": "96.49%",
+    "uptimeMonth": "97.35%",
+    "uptimeYear": "99.52%",
     "time": 632,
     "timeDay": 0,
     "timeWeek": 753,
-    "timeMonth": 599,
+    "timeMonth": 592,
     "timeYear": 635,
     "dailyMinutesDown": {
       "2026-04-09": 33,
@@ -32,7 +32,7 @@
       "2026-12-15": 455,
       "2026-12-26": 87,
       "2026-12-25": 148,
-      "2026-12-28": 5
+      "2026-12-28": 119
     }
   },
   {
@@ -49,7 +49,7 @@
     "time": 334,
     "timeDay": 362,
     "timeWeek": 351,
-    "timeMonth": 300,
+    "timeMonth": 297,
     "timeYear": 323,
     "dailyMinutesDown": {
       "2025-12-31": 59,
@@ -130,7 +130,7 @@
     "time": 362,
     "timeDay": 314,
     "timeWeek": 350,
-    "timeMonth": 285,
+    "timeMonth": 281,
     "timeYear": 343,
     "dailyMinutesDown": {
       "2026-02-08": 22,
@@ -157,7 +157,7 @@
     "time": 627,
     "timeDay": 663,
     "timeWeek": 741,
-    "timeMonth": 617,
+    "timeMonth": 609,
     "timeYear": 630,
     "dailyMinutesDown": {
       "2026-07-22": 181,
@@ -178,15 +178,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/h2www.swgas.com.ico",
     "slug": "h2www-swgas-com",
     "status": "down",
-    "uptime": "99.77%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "97.72%",
-    "uptimeMonth": "96.20%",
-    "uptimeYear": "99.45%",
+    "uptime": "99.76%",
+    "uptimeDay": "92.04%",
+    "uptimeWeek": "96.58%",
+    "uptimeMonth": "95.94%",
+    "uptimeYear": "99.43%",
     "time": 605,
     "timeDay": 0,
     "timeWeek": 691,
-    "timeMonth": 583,
+    "timeMonth": 576,
     "timeYear": 613,
     "dailyMinutesDown": {
       "2026-04-09": 33,
@@ -205,7 +205,7 @@
       "2026-12-15": 450,
       "2026-12-26": 87,
       "2026-12-25": 143,
-      "2026-12-28": 0
+      "2026-12-28": 115
     }
   }
 ]
