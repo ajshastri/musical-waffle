@@ -4,11 +4,11 @@
     "url": "https://www.swgas.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.swgas.com.ico",
     "slug": "southwest-gas",
-    "status": "up",
+    "status": "down",
     "uptime": "99.76%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.65%",
-    "uptimeMonth": "96.62%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "95.60%",
+    "uptimeMonth": "96.61%",
     "uptimeYear": "99.46%",
     "time": 632,
     "timeDay": 832,
@@ -32,7 +32,8 @@
       "2026-12-15": 455,
       "2026-12-26": 87,
       "2026-12-25": 148,
-      "2026-12-28": 438
+      "2026-12-28": 438,
+      "2027-01-02": 5
     }
   },
   {
@@ -176,13 +177,13 @@
     "url": "https://h2www.swgas.com",
     "icon": "https://icons.duckduckgo.com/ip3/h2www.swgas.com.ico",
     "slug": "h2www-swgas-com",
-    "status": "up",
+    "status": "down",
     "uptime": "99.75%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "95.70%",
     "uptimeMonth": "95.21%",
     "uptimeYear": "99.37%",
-    "time": 604,
+    "time": 605,
     "timeDay": 711,
     "timeWeek": 539,
     "timeMonth": 582,
@@ -204,7 +205,8 @@
       "2026-12-15": 450,
       "2026-12-26": 87,
       "2026-12-25": 143,
-      "2026-12-28": 433
+      "2026-12-28": 433,
+      "2027-01-02": 0
     }
   }
 ]
